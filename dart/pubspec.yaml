@@ -1,6 +1,6 @@
 name: apiverve_hospitallookup
 description: "Hospital Lookup is a US hospital directory API covering every Medicare-registered hospital. Search by name, CMS Certification Number, city, state or ZIP code and get the address, phone, hospital type, ownership, emergency services, county and time zone, while paid plans add radius search around a point, the CMS star rating, bed counts and certification dates."
-version: 1.2.8
+version: 1.2.9
 homepage: https://apiverve.com/marketplace/hospitallookup?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/hospitallookup-api/tree/main/dart
 
